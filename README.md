@@ -2,6 +2,7 @@
 **Project:** Adobe Digital Marketing Project  
 **Submitted By:** Srishti Jha (PGDM, 2026–2028, GIMS)  
 **Category:** Hypothetical B2C Campus Service (On-Demand Laundry)
+**Global Link:** https://srishti-03-jha.github.io/LaundroHub-Digital-Marketing-Campaign
 
 ---
 
