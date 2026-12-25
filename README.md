@@ -29,7 +29,7 @@
 - **MOFU (Lead Capture):** One-page landing site offering a **₹99 first-wash coupon**
 - **BOFU (Conversion & Retention):** Facebook retargeting + referral code (*"Dono ko ₹50 off"*)
 
-## 5. Social Media Setup
+## 5. Social Media
 - **Handle / Page:** `@laundrohub.in` (`LaundroHub | Hostel Laundry`)
 - **Instagram:** [https://www.instagram.com/laundrohub.in/](https://www.instagram.com/laundrohub/)
 - **Facebook:** [https://www.facebook.com/laundrohub.in](https://www.facebook.com/laundrohub)
