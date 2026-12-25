@@ -31,6 +31,8 @@
 
 ## 5. Social Media Setup
 - **Handle / Page:** `@laundrohub.in` (`LaundroHub | Hostel Laundry`)
+- **Instagram:** [https://www.instagram.com/laundrohub.in/](https://www.instagram.com/laundrohub.in/)
+- **Facebook:** [https://www.facebook.com/laundrohub.in](https://www.facebook.com/laundrohub.in)
 - **Instagram Bio:** *Skip the laundry pile. 24-hr Hostel & PG Pickup • Wash & Iron. First load @ ₹99.*
 - **Facebook About:** *On-demand doorstep laundry for PG, hostel, and campus residents.*
 
