@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LaundroHub — Hostel & PG Laundry Campaign</title>
+  <style>
+    body { margin:0; font-family: system-ui, sans-serif; background:#0f172a; color:#f8fafc; line-height:1.5; }
+    .wrap { max-width:960px; margin:0 auto; padding:32px 20px; }
+    .hero { display:grid; grid-template-columns:1.2fr 0.8fr; gap:24px; align-items:center; }
+    .card { background:#1e293b; border:1px solid #334155; border-radius:14px; padding:20px; }
+    h1 { font-size:2.2rem; margin:8px 0 12px; }
+    .tag { display:inline-block; background:#0ea5e933; color:#7dd3fc; padding:4px 10px; border-radius:999px; font-size:12px; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:24px; }
+    input, button { width:100%; padding:10px; border-radius:8px; border:1px solid #475569; margin-top:8px; font-size:14px; }
+    input { background:#0f172a; color:#fff; }
+    button { background:#38bdf8; color:#0f172a; font-weight:700; border:none; cursor:pointer; }
+    .ok { color:#4ade80; font-size:13px; margin-top:8px; min-height:18px; }
+    @media (max-width:760px){ .hero, .grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <div>
+        <span class="tag">Adobe Digital Marketing Project • Srishti Jha</span>
+        <h1>LaundroHub</h1>
+        <p>On-demand pickup, 24-hour wash &amp; iron for PG and hostel students. Campaign budget: ₹25,000 across Instagram, Facebook, Google Ads, and campus channels.</p>
+      </div>
+      <div class="card">
+        <h3>Book ₹99 Trial Pickup</h3>
+        <form id="f">
+          <input type="text" required placeholder="Name & Hostel/PG" />
+          <input type="text" value="utm_source=instagram&utm_campaign=laundrohub_launch" />
+          <button type="submit">Claim Demo Slot</button>
+          <div class="ok" id="msg"></div>
+        </form>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card"><strong>Planning</strong><p>1,000 student leads &amp; 200 trial orders in 30 days.</p></div>
+      <div class="card"><strong>Budget</strong><p>IG ₹10k • FB ₹6k • Google ₹5k • Other ₹4k</p></div>
+      <div class="card"><strong>Social</strong><p>@laundrohub.in (IG Reels + FB PG retargeting)</p></div>
+    </div>
+  </div>
+  <script>
+    document.getElementById("f").addEventListener("submit", (e) => {
+      e.preventDefault();
+      document.getElementById("msg").textContent = "Demo pickup logged with UTM tracking.";
+    });
+  </script>
+</body>
+</html>
