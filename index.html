@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LaundroHub — Hostel & PG Laundry Campaign</title>
+  <title>LaundroHub — Hostel &amp; PG Laundry Campaign</title>
   <style>
     body { margin:0; font-family: system-ui, sans-serif; background:#0f172a; color:#f8fafc; line-height:1.5; }
     .wrap { max-width:960px; margin:0 auto; padding:32px 20px; }
@@ -12,9 +12,10 @@
     h1 { font-size:2.2rem; margin:8px 0 12px; }
     .tag { display:inline-block; background:#0ea5e933; color:#7dd3fc; padding:4px 10px; border-radius:999px; font-size:12px; }
     .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:24px; }
-    input, button { width:100%; padding:10px; border-radius:8px; border:1px solid #475569; margin-top:8px; font-size:14px; }
+    input, button { width:100%; padding:10px; border-radius:8px; border:1px solid #475569; margin-top:8px; font-size:14px; box-sizing:border-box; }
     input { background:#0f172a; color:#fff; }
     button { background:#38bdf8; color:#0f172a; font-weight:700; border:none; cursor:pointer; }
+    button:hover { opacity:0.95; }
     .ok { color:#4ade80; font-size:13px; margin-top:8px; min-height:18px; }
     @media (max-width:760px){ .hero, .grid { grid-template-columns:1fr; } }
   </style>
@@ -30,8 +31,8 @@
       <div class="card">
         <h3>Book ₹99 Trial Pickup</h3>
         <form id="f">
-          <input type="text" required placeholder="Name & Hostel/PG" />
-          <input type="text" placeholder="Campaign Source (e.g. IG Reel, Campus Poster, Friend)" />
+          <input type="text" id="hostelInput" required placeholder="Name / Hostel (e.g. Srishti - Girls Hostel)" />
+          <input type="text" id="sourceInput" placeholder="Campaign Source (e.g. Instagram, Campus Poster)" />
           <button type="submit">Claim Demo Slot</button>
           <div class="ok" id="msg"></div>
         </form>
@@ -47,7 +48,13 @@
   <script>
     document.getElementById("f").addEventListener("submit", (e) => {
       e.preventDefault();
-      document.getElementById("msg").textContent = "Demo pickup logged with UTM tracking.";
+      const hostel = document.getElementById("hostelInput").value.trim();
+      const source = document.getElementById("sourceInput").value.trim() || "Direct";
+
+      alert(`Hi Dear ${hostel}, your ₹99 trial laundry pickup slot is booked via ${source}! We will pick up your clothes soon. Thank you for choosing LaundroHub! 🧺`);
+
+      e.target.reset();
+      document.getElementById("msg").textContent = `Booking confirmed for ${hostel}!`;
     });
   </script>
 </body>
